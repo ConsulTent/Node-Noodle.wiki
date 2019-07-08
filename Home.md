@@ -1,10 +1,8 @@
-Welcome to the noodle_binaries wiki!
+Welcome to the Node Noodle wiki!
 
-First, fill out our [Google Form](https://forms.gle/kCt3NKx61ii1EHb27).
+Please bear with us as we update this wiki from the previous binary-only ZCoin release.
 
-Fill out the test feedback form here:  [Feedback Form](https://forms.gle/FnRcdPotAXJjgKqv6)
-
-Once you've downloaded the binary, rename it to 'noodle' and move the binary to your coin's binary directory.
+Grab the binary, or compile using ./build.sh
 
 For ZCoin, this directory is where 'zcoin-cli' lives.
 
