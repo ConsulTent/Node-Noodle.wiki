@@ -12,8 +12,9 @@ You will probably want to send alerts.  Noodle supports authenticated and regula
 **Node Noodle will send an alert when there are 5 consecutive failures that are 3x behind the current block time.**
 
 ### With Google
-Setup an [application password](https://support.google.com/accounts/answer/185833?hl=en) for extra account security, and to have a separate password for the alerts.
-Format: "HOST;PORT;FROM;TO[;USERNAME;PASSWORD]"
+Setup a separate, new Gmail account.  Using the new Gmail account, create an [application password](https://support.google.com/accounts/answer/185833?hl=en) for extra account security. This will keep your main account safe, and you will be able to email yourself.
+
+_Format:_ **"HOST;PORT;FROM;TO[;USERNAME;PASSWORD]"**
 
 ./noodle -a "smtp.gmail.com;587;noodle@my.domain.local;to_user@gmail.com;gmailloginuser@gmail.com;lojxkqqvhelosbak"
 The above will send alerts to "to_user@gmail.com" from "noodle@my.domain.local".
