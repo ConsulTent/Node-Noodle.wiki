@@ -1,0 +1,9 @@
+It's super easy to add your own coin to Node Noodle!
+
+Here's how.  Clone the git repo, and edit the following file: **config.go**
+
+You don't need to know go, just a bit of Json will do.
+
+Make sure you test the commands using your coin, and run the **json** parts through a linter!
+
+Finally, do a **PR** and we'll release the binary on our next release cycle!
