@@ -30,3 +30,6 @@ If you want to send alerts without authentication, here's an example using the [
 
 The above will send alerts to "alerts@sharklasers.com" from "noodle@my.domain.local".
 
+***
+
+Continue on to [Advanced Usage](https://github.com/ConsulTent/Node-Noodle/wiki/Advanced-Usage)
