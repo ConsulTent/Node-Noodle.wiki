@@ -6,6 +6,8 @@
 ## Basic
 If you only need to monitor, simply running ./noodle will monitor and report on screen the block latency.
 
+Running with -v will show you a bit more; the avergage block time and max block time for the last 10 blocks.
+
 ## Alerting
 You will probably want to send alerts.  Noodle supports authenticated and regular SMTP alerts.
 
