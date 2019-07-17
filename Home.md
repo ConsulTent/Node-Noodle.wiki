@@ -17,6 +17,7 @@ It should look like the image above (except for the supported coin).
 # Methodology
 
 Node Noodle was created to assist in monitoring masternodes (as well as stakecoins).  Specifically, to allow keeping track of block time drift to avoid your Masternode (or Znode) from getting the dreaded *RESTART_REQUIRED* error.   Node Noodle can send you an alert before this happens!
+
 Node Noodle also plays well with [Monit](https://mmonit.com/monit/), specifically with shutting down the coin daemon, and waiting for monit to bring it back up.  It can also work without Monit, but it's not as robust.
 
 Please report any errors!
