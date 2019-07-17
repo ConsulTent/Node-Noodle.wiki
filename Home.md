@@ -6,6 +6,8 @@ Grab the binary, or compile using ./build.sh
 
 Drop the binary wherever your the "-cli" binary lives.
 
+You **MUST MUST MUST** have your ***coin*.conf** file setup so that the "-cli" program works, or you've started your coin with the correct *rpc* arguments for it work.
+
 Here's a Zcoin example:
 
 ![](https://user-images.githubusercontent.com/691270/60327991-d9007580-99bf-11e9-8b9c-9a31041b0c53.png)
