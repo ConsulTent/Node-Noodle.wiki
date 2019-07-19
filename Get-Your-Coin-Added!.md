@@ -5,7 +5,10 @@ Here's how.  Clone the git repo, and edit the following file: **[config.go](http
 You don't need to know go, just a bit of Json will do.
 
 Make sure you test the commands using your coin, and run the **json** parts through a linter,
-or if you have golang installed, run: *go test*
+or if you have golang installed, run: 
+
+*go test*
+
 Which will auto-lint for you.
 
 Finally, do a **PR** and we'll release the binary on our next release cycle!
