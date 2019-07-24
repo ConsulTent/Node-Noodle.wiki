@@ -14,4 +14,4 @@ Tool list:
 
 
 Here's a quick example of setting up *StatusCake* for [Zcoin](http://zcoin.io/) Masternode use:
-<img width="1111" alt="Screenshot 2019-07-24 at 11 07 37 PM" src="https://user-images.githubusercontent.com/691270/61805569-9b7cf400-ae68-11e9-92fc-791ae6ba4538.png">
+<a href="https://www.statuscake.com/statuscake-long-page/?a_aid=5d3874d324974&amp;a_bid=25187203" target="_blank"><img src="https://user-images.githubusercontent.com/691270/61805569-9b7cf400-ae68-11e9-92fc-791ae6ba4538.png" alt="FREE Domain Monitoring" title="FREE Domain Monitoring" width="1111" /></a><img style="border:0" src="https://partners.statuscake.com/scripts/yei4k6h?a_aid=5d3874d324974&amp;a_bid=25187203" width="1" height="1" alt="" />
