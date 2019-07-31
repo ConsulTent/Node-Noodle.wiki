@@ -22,6 +22,8 @@ Node Noodle was created to assist in monitoring masternodes (as well as stakecoi
 
 Node Noodle also plays well with [Monit](https://mmonit.com/monit/), specifically with shutting down the coin daemon, and waiting for monit to bring it back up.  It can also work without Monit, but it's not as robust.
 
+We've added initial support for checking of Insight servers to report network drifts.  This feature is still experimental and may or may not work properly.  Please report any issues via the Issue tracker above.
+
 Please report any errors!
 ***
 
