@@ -14,3 +14,6 @@ The specific options for this are:
 **-f** After this many consecutive drift failure (via the spread specified by *-o*) we send an alert.
 
 **-o** This is the number of *-f* failures that are permitted before an alert is generated and sent.
+
+**-n** Prevents external checks, such as the Insight API from being used (legacy behaviour).
+To view Insight block lag, use **-v**
