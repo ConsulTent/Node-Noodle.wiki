@@ -14,6 +14,8 @@ Here's a Zcoin example:
 
 It should look like the image above (except for the supported coin).
 
+Run ./noodle, it will auto-detect a supported coin.  Run ./noodle -v for some more exciting info!
+
 ***
 
 # Methodology
