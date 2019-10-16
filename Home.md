@@ -1,3 +1,5 @@
+# Home & Quick Start
+
 Welcome to the Node Noodle wiki!
 
 Please bear with us as we update this wiki.
