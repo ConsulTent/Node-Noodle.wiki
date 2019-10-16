@@ -1,6 +1,6 @@
 ## External Monitoring
 
-TBD
+Please see [Complete Monitoring - External Monitoring](https://github.com/ConsulTent/Node-Noodle/wiki/Complete-Monitoring-of-your-Masternode#external-monitoring)
 
 
 ## Insight
