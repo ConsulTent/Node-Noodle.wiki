@@ -6,7 +6,7 @@ Please bear with us as we update this wiki.
 
 Grab the binary, or compile using ./build.sh
 
-Drop the binary wherever your the "-cli" binary lives.
+Drop the binary wherever your the "-cli", or main coin binary lives.
 
 Node Noodle requires a functional command line client for your coin.  For modern coins like *ZCoin* or *Dash*, these would be ***zcoin-cli*** and ***dash-cli***, for legacy clients like *EliteCoin*, it would just be ***1337d***.   You shouldn't worry about the names, as these are already preconfigured if the coin is supported: `./noodle -c`.  You only need to make sure it can access the running coin daemon without any extra arguments.  Therefore,  you **MUST MUST MUST** have your ***coin*.conf** file setup so that the "-cli" program works, or you've started your coin with the correct *rpc* arguments for it work.  
 
