@@ -1,4 +1,4 @@
-If you want to add a new coin to Node Noodle, it's very easy, but must understand the methodology used.
+If you want to add a new coin to Node Noodle, it's very easy, but you must understand the methodology used.
 
 *config.go* encapsulates a json config.  You only need to edit the json part of the config.  Saving, and running go test, will automatically verify the json config to make sure it passes a lint test.
 
