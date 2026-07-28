@@ -1,5 +1,7 @@
 # Home & Quick Start
-![Node Noodle](https://user-images.githubusercontent.com/691270/73527102-6ff94880-444d-11ea-92d1-c10b6bf87dd9.png)
+
+<img width="349" height="727" alt="node_noodle2" src="https://github.com/user-attachments/assets/ae3abef9-1cfd-4764-b679-5184b242daa9" />
+
 Welcome to the Node Noodle wiki!
 
 Please bear with us as we update this wiki.
